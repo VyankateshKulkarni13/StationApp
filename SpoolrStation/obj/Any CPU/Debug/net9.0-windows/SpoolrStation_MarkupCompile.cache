@@ -1,0 +1,20 @@
+﻿SpoolrStation
+
+
+winexe
+C#
+.cs
+D:\Spoolr Project\Spoolr\spoolr-station\SpoolrStation\obj\Any CPU\Debug\net9.0-windows\
+SpoolrStation
+none
+false
+TRACE;DEBUG;NET;NET9_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+D:\Spoolr Project\Spoolr\spoolr-station\SpoolrStation\App.xaml
+6136343537
+4-755388296
+60453575319
+244771884219
+MainWindow.xaml;Views\DocumentPreviewWindow.xaml;Views\JobOfferWindow.xaml;Views\JobsQueueView.xaml;Views\LoginWindow.xaml;Views\PrinterManagementControl.xaml;
+
+True
+
