@@ -530,7 +530,8 @@ public class MainViewModel : BaseViewModel
             Console.WriteLine($"Token Length: {_authService.CurrentSession.JwtToken.Length}");
             Console.WriteLine($"Auth Service Valid: {_authService.CurrentSession.IsValid}");
             
-            var previewResult = await documentService.GetDocumentPreviewAsync(documentJob);
+            var authToken = _authService?.CurrentSession?.JwtToken;
+            var previewResult = await documentService.GetDocumentPreviewAsync(documentJob, authToken);
 
             if (!previewResult.Success)
             {
